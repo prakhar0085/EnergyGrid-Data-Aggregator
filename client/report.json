@@ -1,0 +1,3010 @@
+{
+  "metadata": {
+    "total_devices": 500,
+    "fetched_count": 500,
+    "duration_seconds": 51.995,
+    "timestamp": "2026-02-04T05:22:18.775Z"
+  },
+  "data": [
+    {
+      "sn": "SN-000",
+      "power": "2.36 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:26.827Z"
+    },
+    {
+      "sn": "SN-001",
+      "power": "3.06 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:26.828Z"
+    },
+    {
+      "sn": "SN-002",
+      "power": "3.04 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:26.828Z"
+    },
+    {
+      "sn": "SN-003",
+      "power": "2.26 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:26.828Z"
+    },
+    {
+      "sn": "SN-004",
+      "power": "0.01 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:26.828Z"
+    },
+    {
+      "sn": "SN-005",
+      "power": "3.61 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:26.828Z"
+    },
+    {
+      "sn": "SN-006",
+      "power": "4.10 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:26.828Z"
+    },
+    {
+      "sn": "SN-007",
+      "power": "4.06 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:26.828Z"
+    },
+    {
+      "sn": "SN-008",
+      "power": "0.54 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:26.828Z"
+    },
+    {
+      "sn": "SN-009",
+      "power": "0.28 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:26.828Z"
+    },
+    {
+      "sn": "SN-010",
+      "power": "4.44 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:27.838Z"
+    },
+    {
+      "sn": "SN-011",
+      "power": "2.43 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:27.838Z"
+    },
+    {
+      "sn": "SN-012",
+      "power": "1.43 kW",
+      "status": "Offline",
+      "last_updated": "2026-02-04T05:21:27.838Z"
+    },
+    {
+      "sn": "SN-013",
+      "power": "4.11 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:27.838Z"
+    },
+    {
+      "sn": "SN-014",
+      "power": "0.43 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:27.838Z"
+    },
+    {
+      "sn": "SN-015",
+      "power": "0.73 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:27.838Z"
+    },
+    {
+      "sn": "SN-016",
+      "power": "0.88 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:27.838Z"
+    },
+    {
+      "sn": "SN-017",
+      "power": "3.52 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:27.838Z"
+    },
+    {
+      "sn": "SN-018",
+      "power": "4.82 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:27.838Z"
+    },
+    {
+      "sn": "SN-019",
+      "power": "4.14 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:27.838Z"
+    },
+    {
+      "sn": "SN-020",
+      "power": "0.93 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:28.893Z"
+    },
+    {
+      "sn": "SN-021",
+      "power": "4.88 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:28.893Z"
+    },
+    {
+      "sn": "SN-022",
+      "power": "2.84 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:28.893Z"
+    },
+    {
+      "sn": "SN-023",
+      "power": "1.53 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:28.893Z"
+    },
+    {
+      "sn": "SN-024",
+      "power": "3.25 kW",
+      "status": "Offline",
+      "last_updated": "2026-02-04T05:21:28.893Z"
+    },
+    {
+      "sn": "SN-025",
+      "power": "2.70 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:28.893Z"
+    },
+    {
+      "sn": "SN-026",
+      "power": "3.03 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:28.893Z"
+    },
+    {
+      "sn": "SN-027",
+      "power": "1.30 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:28.893Z"
+    },
+    {
+      "sn": "SN-028",
+      "power": "0.74 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:28.893Z"
+    },
+    {
+      "sn": "SN-029",
+      "power": "2.71 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:28.893Z"
+    },
+    {
+      "sn": "SN-030",
+      "power": "2.60 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:29.955Z"
+    },
+    {
+      "sn": "SN-031",
+      "power": "0.40 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:29.955Z"
+    },
+    {
+      "sn": "SN-032",
+      "power": "4.86 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:29.955Z"
+    },
+    {
+      "sn": "SN-033",
+      "power": "4.16 kW",
+      "status": "Offline",
+      "last_updated": "2026-02-04T05:21:29.955Z"
+    },
+    {
+      "sn": "SN-034",
+      "power": "0.54 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:29.955Z"
+    },
+    {
+      "sn": "SN-035",
+      "power": "3.01 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:29.955Z"
+    },
+    {
+      "sn": "SN-036",
+      "power": "3.78 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:29.955Z"
+    },
+    {
+      "sn": "SN-037",
+      "power": "4.44 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:29.955Z"
+    },
+    {
+      "sn": "SN-038",
+      "power": "1.66 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:29.955Z"
+    },
+    {
+      "sn": "SN-039",
+      "power": "2.22 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:29.955Z"
+    },
+    {
+      "sn": "SN-040",
+      "power": "0.23 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:31.007Z"
+    },
+    {
+      "sn": "SN-041",
+      "power": "3.85 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:31.007Z"
+    },
+    {
+      "sn": "SN-042",
+      "power": "1.56 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:31.007Z"
+    },
+    {
+      "sn": "SN-043",
+      "power": "1.97 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:31.007Z"
+    },
+    {
+      "sn": "SN-044",
+      "power": "3.21 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:31.007Z"
+    },
+    {
+      "sn": "SN-045",
+      "power": "2.17 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:31.007Z"
+    },
+    {
+      "sn": "SN-046",
+      "power": "2.10 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:31.007Z"
+    },
+    {
+      "sn": "SN-047",
+      "power": "0.54 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:31.007Z"
+    },
+    {
+      "sn": "SN-048",
+      "power": "3.81 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:31.007Z"
+    },
+    {
+      "sn": "SN-049",
+      "power": "0.41 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:31.007Z"
+    },
+    {
+      "sn": "SN-050",
+      "power": "0.93 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:32.071Z"
+    },
+    {
+      "sn": "SN-051",
+      "power": "3.65 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:32.071Z"
+    },
+    {
+      "sn": "SN-052",
+      "power": "4.86 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:32.071Z"
+    },
+    {
+      "sn": "SN-053",
+      "power": "2.33 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:32.071Z"
+    },
+    {
+      "sn": "SN-054",
+      "power": "2.34 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:32.071Z"
+    },
+    {
+      "sn": "SN-055",
+      "power": "0.87 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:32.071Z"
+    },
+    {
+      "sn": "SN-056",
+      "power": "4.08 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:32.071Z"
+    },
+    {
+      "sn": "SN-057",
+      "power": "4.21 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:32.071Z"
+    },
+    {
+      "sn": "SN-058",
+      "power": "4.11 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:32.071Z"
+    },
+    {
+      "sn": "SN-059",
+      "power": "0.72 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:32.071Z"
+    },
+    {
+      "sn": "SN-060",
+      "power": "4.16 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:33.131Z"
+    },
+    {
+      "sn": "SN-061",
+      "power": "2.76 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:33.131Z"
+    },
+    {
+      "sn": "SN-062",
+      "power": "1.04 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:33.131Z"
+    },
+    {
+      "sn": "SN-063",
+      "power": "3.45 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:33.131Z"
+    },
+    {
+      "sn": "SN-064",
+      "power": "4.61 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:33.131Z"
+    },
+    {
+      "sn": "SN-065",
+      "power": "1.82 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:33.131Z"
+    },
+    {
+      "sn": "SN-066",
+      "power": "1.65 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:33.131Z"
+    },
+    {
+      "sn": "SN-067",
+      "power": "4.52 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:33.131Z"
+    },
+    {
+      "sn": "SN-068",
+      "power": "1.89 kW",
+      "status": "Offline",
+      "last_updated": "2026-02-04T05:21:33.131Z"
+    },
+    {
+      "sn": "SN-069",
+      "power": "3.19 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:33.131Z"
+    },
+    {
+      "sn": "SN-070",
+      "power": "0.09 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:34.194Z"
+    },
+    {
+      "sn": "SN-071",
+      "power": "3.62 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:34.194Z"
+    },
+    {
+      "sn": "SN-072",
+      "power": "0.23 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:34.194Z"
+    },
+    {
+      "sn": "SN-073",
+      "power": "0.58 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:34.194Z"
+    },
+    {
+      "sn": "SN-074",
+      "power": "1.23 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:34.194Z"
+    },
+    {
+      "sn": "SN-075",
+      "power": "0.64 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:34.194Z"
+    },
+    {
+      "sn": "SN-076",
+      "power": "0.67 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:34.194Z"
+    },
+    {
+      "sn": "SN-077",
+      "power": "4.93 kW",
+      "status": "Offline",
+      "last_updated": "2026-02-04T05:21:34.194Z"
+    },
+    {
+      "sn": "SN-078",
+      "power": "4.15 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:34.194Z"
+    },
+    {
+      "sn": "SN-079",
+      "power": "1.98 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:34.194Z"
+    },
+    {
+      "sn": "SN-080",
+      "power": "1.13 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:35.259Z"
+    },
+    {
+      "sn": "SN-081",
+      "power": "1.96 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:35.259Z"
+    },
+    {
+      "sn": "SN-082",
+      "power": "0.44 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:35.259Z"
+    },
+    {
+      "sn": "SN-083",
+      "power": "0.67 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:35.259Z"
+    },
+    {
+      "sn": "SN-084",
+      "power": "4.82 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:35.259Z"
+    },
+    {
+      "sn": "SN-085",
+      "power": "3.61 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:35.259Z"
+    },
+    {
+      "sn": "SN-086",
+      "power": "3.66 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:35.259Z"
+    },
+    {
+      "sn": "SN-087",
+      "power": "4.77 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:35.259Z"
+    },
+    {
+      "sn": "SN-088",
+      "power": "3.01 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:35.259Z"
+    },
+    {
+      "sn": "SN-089",
+      "power": "2.86 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:35.259Z"
+    },
+    {
+      "sn": "SN-090",
+      "power": "0.80 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:36.323Z"
+    },
+    {
+      "sn": "SN-091",
+      "power": "3.56 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:36.324Z"
+    },
+    {
+      "sn": "SN-092",
+      "power": "2.79 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:36.324Z"
+    },
+    {
+      "sn": "SN-093",
+      "power": "0.84 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:36.324Z"
+    },
+    {
+      "sn": "SN-094",
+      "power": "4.73 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:36.324Z"
+    },
+    {
+      "sn": "SN-095",
+      "power": "3.48 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:36.324Z"
+    },
+    {
+      "sn": "SN-096",
+      "power": "1.83 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:36.324Z"
+    },
+    {
+      "sn": "SN-097",
+      "power": "2.72 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:36.324Z"
+    },
+    {
+      "sn": "SN-098",
+      "power": "0.67 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:36.324Z"
+    },
+    {
+      "sn": "SN-099",
+      "power": "2.19 kW",
+      "status": "Offline",
+      "last_updated": "2026-02-04T05:21:36.324Z"
+    },
+    {
+      "sn": "SN-100",
+      "power": "1.99 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:37.372Z"
+    },
+    {
+      "sn": "SN-101",
+      "power": "1.82 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:37.372Z"
+    },
+    {
+      "sn": "SN-102",
+      "power": "0.48 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:37.372Z"
+    },
+    {
+      "sn": "SN-103",
+      "power": "4.11 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:37.372Z"
+    },
+    {
+      "sn": "SN-104",
+      "power": "3.78 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:37.372Z"
+    },
+    {
+      "sn": "SN-105",
+      "power": "4.38 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:37.372Z"
+    },
+    {
+      "sn": "SN-106",
+      "power": "3.83 kW",
+      "status": "Offline",
+      "last_updated": "2026-02-04T05:21:37.372Z"
+    },
+    {
+      "sn": "SN-107",
+      "power": "1.30 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:37.372Z"
+    },
+    {
+      "sn": "SN-108",
+      "power": "0.93 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:37.372Z"
+    },
+    {
+      "sn": "SN-109",
+      "power": "2.47 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:37.372Z"
+    },
+    {
+      "sn": "SN-110",
+      "power": "1.11 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:38.435Z"
+    },
+    {
+      "sn": "SN-111",
+      "power": "0.88 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:38.435Z"
+    },
+    {
+      "sn": "SN-112",
+      "power": "3.21 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:38.435Z"
+    },
+    {
+      "sn": "SN-113",
+      "power": "4.25 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:38.435Z"
+    },
+    {
+      "sn": "SN-114",
+      "power": "4.48 kW",
+      "status": "Offline",
+      "last_updated": "2026-02-04T05:21:38.435Z"
+    },
+    {
+      "sn": "SN-115",
+      "power": "4.86 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:38.435Z"
+    },
+    {
+      "sn": "SN-116",
+      "power": "2.41 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:38.435Z"
+    },
+    {
+      "sn": "SN-117",
+      "power": "3.49 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:38.435Z"
+    },
+    {
+      "sn": "SN-118",
+      "power": "1.08 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:38.435Z"
+    },
+    {
+      "sn": "SN-119",
+      "power": "1.13 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:38.435Z"
+    },
+    {
+      "sn": "SN-120",
+      "power": "0.25 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:39.495Z"
+    },
+    {
+      "sn": "SN-121",
+      "power": "1.59 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:39.495Z"
+    },
+    {
+      "sn": "SN-122",
+      "power": "3.29 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:39.495Z"
+    },
+    {
+      "sn": "SN-123",
+      "power": "1.65 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:39.495Z"
+    },
+    {
+      "sn": "SN-124",
+      "power": "3.07 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:39.495Z"
+    },
+    {
+      "sn": "SN-125",
+      "power": "0.25 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:39.495Z"
+    },
+    {
+      "sn": "SN-126",
+      "power": "2.11 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:39.495Z"
+    },
+    {
+      "sn": "SN-127",
+      "power": "3.45 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:39.495Z"
+    },
+    {
+      "sn": "SN-128",
+      "power": "4.69 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:39.495Z"
+    },
+    {
+      "sn": "SN-129",
+      "power": "0.69 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:39.495Z"
+    },
+    {
+      "sn": "SN-130",
+      "power": "0.25 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:40.561Z"
+    },
+    {
+      "sn": "SN-131",
+      "power": "4.35 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:40.561Z"
+    },
+    {
+      "sn": "SN-132",
+      "power": "2.94 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:40.561Z"
+    },
+    {
+      "sn": "SN-133",
+      "power": "0.73 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:40.561Z"
+    },
+    {
+      "sn": "SN-134",
+      "power": "1.09 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:40.561Z"
+    },
+    {
+      "sn": "SN-135",
+      "power": "2.77 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:40.561Z"
+    },
+    {
+      "sn": "SN-136",
+      "power": "0.54 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:40.561Z"
+    },
+    {
+      "sn": "SN-137",
+      "power": "0.79 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:40.561Z"
+    },
+    {
+      "sn": "SN-138",
+      "power": "2.59 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:40.561Z"
+    },
+    {
+      "sn": "SN-139",
+      "power": "1.58 kW",
+      "status": "Offline",
+      "last_updated": "2026-02-04T05:21:40.561Z"
+    },
+    {
+      "sn": "SN-140",
+      "power": "1.48 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:41.620Z"
+    },
+    {
+      "sn": "SN-141",
+      "power": "3.02 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:41.620Z"
+    },
+    {
+      "sn": "SN-142",
+      "power": "0.25 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:41.620Z"
+    },
+    {
+      "sn": "SN-143",
+      "power": "4.33 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:41.620Z"
+    },
+    {
+      "sn": "SN-144",
+      "power": "2.05 kW",
+      "status": "Offline",
+      "last_updated": "2026-02-04T05:21:41.620Z"
+    },
+    {
+      "sn": "SN-145",
+      "power": "4.76 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:41.620Z"
+    },
+    {
+      "sn": "SN-146",
+      "power": "0.98 kW",
+      "status": "Offline",
+      "last_updated": "2026-02-04T05:21:41.620Z"
+    },
+    {
+      "sn": "SN-147",
+      "power": "3.46 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:41.620Z"
+    },
+    {
+      "sn": "SN-148",
+      "power": "2.86 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:41.620Z"
+    },
+    {
+      "sn": "SN-149",
+      "power": "0.41 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:41.620Z"
+    },
+    {
+      "sn": "SN-150",
+      "power": "3.05 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:42.679Z"
+    },
+    {
+      "sn": "SN-151",
+      "power": "0.08 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:42.679Z"
+    },
+    {
+      "sn": "SN-152",
+      "power": "3.79 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:42.679Z"
+    },
+    {
+      "sn": "SN-153",
+      "power": "1.46 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:42.679Z"
+    },
+    {
+      "sn": "SN-154",
+      "power": "2.03 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:42.679Z"
+    },
+    {
+      "sn": "SN-155",
+      "power": "2.63 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:42.679Z"
+    },
+    {
+      "sn": "SN-156",
+      "power": "1.24 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:42.679Z"
+    },
+    {
+      "sn": "SN-157",
+      "power": "1.97 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:42.679Z"
+    },
+    {
+      "sn": "SN-158",
+      "power": "4.38 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:42.679Z"
+    },
+    {
+      "sn": "SN-159",
+      "power": "0.44 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:42.679Z"
+    },
+    {
+      "sn": "SN-160",
+      "power": "1.54 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:43.736Z"
+    },
+    {
+      "sn": "SN-161",
+      "power": "2.89 kW",
+      "status": "Offline",
+      "last_updated": "2026-02-04T05:21:43.736Z"
+    },
+    {
+      "sn": "SN-162",
+      "power": "3.76 kW",
+      "status": "Offline",
+      "last_updated": "2026-02-04T05:21:43.736Z"
+    },
+    {
+      "sn": "SN-163",
+      "power": "3.42 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:43.736Z"
+    },
+    {
+      "sn": "SN-164",
+      "power": "4.16 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:43.736Z"
+    },
+    {
+      "sn": "SN-165",
+      "power": "0.27 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:43.736Z"
+    },
+    {
+      "sn": "SN-166",
+      "power": "1.09 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:43.736Z"
+    },
+    {
+      "sn": "SN-167",
+      "power": "1.15 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:43.736Z"
+    },
+    {
+      "sn": "SN-168",
+      "power": "4.60 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:43.736Z"
+    },
+    {
+      "sn": "SN-169",
+      "power": "0.08 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:43.736Z"
+    },
+    {
+      "sn": "SN-170",
+      "power": "3.41 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:44.795Z"
+    },
+    {
+      "sn": "SN-171",
+      "power": "3.43 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:44.796Z"
+    },
+    {
+      "sn": "SN-172",
+      "power": "3.32 kW",
+      "status": "Offline",
+      "last_updated": "2026-02-04T05:21:44.796Z"
+    },
+    {
+      "sn": "SN-173",
+      "power": "4.35 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:44.796Z"
+    },
+    {
+      "sn": "SN-174",
+      "power": "4.09 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:44.796Z"
+    },
+    {
+      "sn": "SN-175",
+      "power": "4.73 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:44.796Z"
+    },
+    {
+      "sn": "SN-176",
+      "power": "0.39 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:44.796Z"
+    },
+    {
+      "sn": "SN-177",
+      "power": "2.56 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:44.796Z"
+    },
+    {
+      "sn": "SN-178",
+      "power": "3.74 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:44.796Z"
+    },
+    {
+      "sn": "SN-179",
+      "power": "4.36 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:44.796Z"
+    },
+    {
+      "sn": "SN-180",
+      "power": "4.66 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:45.854Z"
+    },
+    {
+      "sn": "SN-181",
+      "power": "0.99 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:45.854Z"
+    },
+    {
+      "sn": "SN-182",
+      "power": "4.10 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:45.854Z"
+    },
+    {
+      "sn": "SN-183",
+      "power": "2.06 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:45.854Z"
+    },
+    {
+      "sn": "SN-184",
+      "power": "0.72 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:45.854Z"
+    },
+    {
+      "sn": "SN-185",
+      "power": "0.65 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:45.854Z"
+    },
+    {
+      "sn": "SN-186",
+      "power": "3.79 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:45.854Z"
+    },
+    {
+      "sn": "SN-187",
+      "power": "4.02 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:45.854Z"
+    },
+    {
+      "sn": "SN-188",
+      "power": "2.93 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:45.854Z"
+    },
+    {
+      "sn": "SN-189",
+      "power": "1.20 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:45.854Z"
+    },
+    {
+      "sn": "SN-190",
+      "power": "0.32 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:46.918Z"
+    },
+    {
+      "sn": "SN-191",
+      "power": "1.43 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:46.918Z"
+    },
+    {
+      "sn": "SN-192",
+      "power": "4.02 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:46.918Z"
+    },
+    {
+      "sn": "SN-193",
+      "power": "3.72 kW",
+      "status": "Offline",
+      "last_updated": "2026-02-04T05:21:46.918Z"
+    },
+    {
+      "sn": "SN-194",
+      "power": "0.31 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:46.918Z"
+    },
+    {
+      "sn": "SN-195",
+      "power": "2.35 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:46.918Z"
+    },
+    {
+      "sn": "SN-196",
+      "power": "3.47 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:46.918Z"
+    },
+    {
+      "sn": "SN-197",
+      "power": "0.30 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:46.918Z"
+    },
+    {
+      "sn": "SN-198",
+      "power": "2.15 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:46.918Z"
+    },
+    {
+      "sn": "SN-199",
+      "power": "1.87 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:46.918Z"
+    },
+    {
+      "sn": "SN-200",
+      "power": "2.64 kW",
+      "status": "Offline",
+      "last_updated": "2026-02-04T05:21:47.979Z"
+    },
+    {
+      "sn": "SN-201",
+      "power": "2.88 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:47.979Z"
+    },
+    {
+      "sn": "SN-202",
+      "power": "4.46 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:47.979Z"
+    },
+    {
+      "sn": "SN-203",
+      "power": "4.40 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:47.979Z"
+    },
+    {
+      "sn": "SN-204",
+      "power": "2.72 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:47.979Z"
+    },
+    {
+      "sn": "SN-205",
+      "power": "2.34 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:47.979Z"
+    },
+    {
+      "sn": "SN-206",
+      "power": "1.54 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:47.979Z"
+    },
+    {
+      "sn": "SN-207",
+      "power": "1.13 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:47.979Z"
+    },
+    {
+      "sn": "SN-208",
+      "power": "1.40 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:47.979Z"
+    },
+    {
+      "sn": "SN-209",
+      "power": "4.54 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:47.979Z"
+    },
+    {
+      "sn": "SN-210",
+      "power": "4.34 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:49.033Z"
+    },
+    {
+      "sn": "SN-211",
+      "power": "4.00 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:49.033Z"
+    },
+    {
+      "sn": "SN-212",
+      "power": "0.14 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:49.033Z"
+    },
+    {
+      "sn": "SN-213",
+      "power": "2.56 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:49.033Z"
+    },
+    {
+      "sn": "SN-214",
+      "power": "0.94 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:49.033Z"
+    },
+    {
+      "sn": "SN-215",
+      "power": "4.41 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:49.033Z"
+    },
+    {
+      "sn": "SN-216",
+      "power": "4.55 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:49.033Z"
+    },
+    {
+      "sn": "SN-217",
+      "power": "1.93 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:49.033Z"
+    },
+    {
+      "sn": "SN-218",
+      "power": "4.42 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:49.033Z"
+    },
+    {
+      "sn": "SN-219",
+      "power": "1.02 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:49.033Z"
+    },
+    {
+      "sn": "SN-220",
+      "power": "1.81 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:50.093Z"
+    },
+    {
+      "sn": "SN-221",
+      "power": "0.74 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:50.093Z"
+    },
+    {
+      "sn": "SN-222",
+      "power": "0.17 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:50.093Z"
+    },
+    {
+      "sn": "SN-223",
+      "power": "2.92 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:50.093Z"
+    },
+    {
+      "sn": "SN-224",
+      "power": "0.81 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:50.093Z"
+    },
+    {
+      "sn": "SN-225",
+      "power": "2.84 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:50.093Z"
+    },
+    {
+      "sn": "SN-226",
+      "power": "3.14 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:50.093Z"
+    },
+    {
+      "sn": "SN-227",
+      "power": "4.95 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:50.093Z"
+    },
+    {
+      "sn": "SN-228",
+      "power": "3.60 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:50.093Z"
+    },
+    {
+      "sn": "SN-229",
+      "power": "0.36 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:50.093Z"
+    },
+    {
+      "sn": "SN-230",
+      "power": "4.40 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:51.158Z"
+    },
+    {
+      "sn": "SN-231",
+      "power": "4.54 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:51.158Z"
+    },
+    {
+      "sn": "SN-232",
+      "power": "2.73 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:51.158Z"
+    },
+    {
+      "sn": "SN-233",
+      "power": "2.62 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:51.158Z"
+    },
+    {
+      "sn": "SN-234",
+      "power": "3.11 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:51.158Z"
+    },
+    {
+      "sn": "SN-235",
+      "power": "1.90 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:51.158Z"
+    },
+    {
+      "sn": "SN-236",
+      "power": "4.26 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:51.158Z"
+    },
+    {
+      "sn": "SN-237",
+      "power": "2.75 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:51.158Z"
+    },
+    {
+      "sn": "SN-238",
+      "power": "3.68 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:51.158Z"
+    },
+    {
+      "sn": "SN-239",
+      "power": "1.01 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:51.158Z"
+    },
+    {
+      "sn": "SN-240",
+      "power": "1.24 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:52.218Z"
+    },
+    {
+      "sn": "SN-241",
+      "power": "1.63 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:52.219Z"
+    },
+    {
+      "sn": "SN-242",
+      "power": "0.71 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:52.219Z"
+    },
+    {
+      "sn": "SN-243",
+      "power": "4.69 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:52.219Z"
+    },
+    {
+      "sn": "SN-244",
+      "power": "1.40 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:52.219Z"
+    },
+    {
+      "sn": "SN-245",
+      "power": "4.32 kW",
+      "status": "Offline",
+      "last_updated": "2026-02-04T05:21:52.219Z"
+    },
+    {
+      "sn": "SN-246",
+      "power": "2.69 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:52.219Z"
+    },
+    {
+      "sn": "SN-247",
+      "power": "4.74 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:52.219Z"
+    },
+    {
+      "sn": "SN-248",
+      "power": "3.55 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:52.219Z"
+    },
+    {
+      "sn": "SN-249",
+      "power": "4.05 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:52.219Z"
+    },
+    {
+      "sn": "SN-250",
+      "power": "3.08 kW",
+      "status": "Offline",
+      "last_updated": "2026-02-04T05:21:53.283Z"
+    },
+    {
+      "sn": "SN-251",
+      "power": "2.61 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:53.283Z"
+    },
+    {
+      "sn": "SN-252",
+      "power": "0.21 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:53.283Z"
+    },
+    {
+      "sn": "SN-253",
+      "power": "4.64 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:53.283Z"
+    },
+    {
+      "sn": "SN-254",
+      "power": "4.33 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:53.283Z"
+    },
+    {
+      "sn": "SN-255",
+      "power": "4.27 kW",
+      "status": "Offline",
+      "last_updated": "2026-02-04T05:21:53.283Z"
+    },
+    {
+      "sn": "SN-256",
+      "power": "1.40 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:53.283Z"
+    },
+    {
+      "sn": "SN-257",
+      "power": "2.30 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:53.283Z"
+    },
+    {
+      "sn": "SN-258",
+      "power": "1.28 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:53.283Z"
+    },
+    {
+      "sn": "SN-259",
+      "power": "3.35 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:53.283Z"
+    },
+    {
+      "sn": "SN-260",
+      "power": "1.52 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:54.348Z"
+    },
+    {
+      "sn": "SN-261",
+      "power": "1.87 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:54.348Z"
+    },
+    {
+      "sn": "SN-262",
+      "power": "3.91 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:54.348Z"
+    },
+    {
+      "sn": "SN-263",
+      "power": "3.24 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:54.348Z"
+    },
+    {
+      "sn": "SN-264",
+      "power": "1.90 kW",
+      "status": "Offline",
+      "last_updated": "2026-02-04T05:21:54.348Z"
+    },
+    {
+      "sn": "SN-265",
+      "power": "2.54 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:54.348Z"
+    },
+    {
+      "sn": "SN-266",
+      "power": "1.50 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:54.348Z"
+    },
+    {
+      "sn": "SN-267",
+      "power": "3.30 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:54.348Z"
+    },
+    {
+      "sn": "SN-268",
+      "power": "1.86 kW",
+      "status": "Offline",
+      "last_updated": "2026-02-04T05:21:54.348Z"
+    },
+    {
+      "sn": "SN-269",
+      "power": "0.69 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:54.348Z"
+    },
+    {
+      "sn": "SN-270",
+      "power": "3.93 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:55.403Z"
+    },
+    {
+      "sn": "SN-271",
+      "power": "4.49 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:55.403Z"
+    },
+    {
+      "sn": "SN-272",
+      "power": "2.12 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:55.403Z"
+    },
+    {
+      "sn": "SN-273",
+      "power": "1.45 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:55.403Z"
+    },
+    {
+      "sn": "SN-274",
+      "power": "3.59 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:55.403Z"
+    },
+    {
+      "sn": "SN-275",
+      "power": "3.67 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:55.403Z"
+    },
+    {
+      "sn": "SN-276",
+      "power": "2.83 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:55.403Z"
+    },
+    {
+      "sn": "SN-277",
+      "power": "0.22 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:55.403Z"
+    },
+    {
+      "sn": "SN-278",
+      "power": "1.41 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:55.403Z"
+    },
+    {
+      "sn": "SN-279",
+      "power": "3.31 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:55.403Z"
+    },
+    {
+      "sn": "SN-280",
+      "power": "2.69 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:56.461Z"
+    },
+    {
+      "sn": "SN-281",
+      "power": "2.55 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:56.462Z"
+    },
+    {
+      "sn": "SN-282",
+      "power": "3.30 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:56.462Z"
+    },
+    {
+      "sn": "SN-283",
+      "power": "1.65 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:56.462Z"
+    },
+    {
+      "sn": "SN-284",
+      "power": "1.59 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:56.462Z"
+    },
+    {
+      "sn": "SN-285",
+      "power": "1.73 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:56.462Z"
+    },
+    {
+      "sn": "SN-286",
+      "power": "1.66 kW",
+      "status": "Offline",
+      "last_updated": "2026-02-04T05:21:56.462Z"
+    },
+    {
+      "sn": "SN-287",
+      "power": "1.92 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:56.462Z"
+    },
+    {
+      "sn": "SN-288",
+      "power": "1.25 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:56.462Z"
+    },
+    {
+      "sn": "SN-289",
+      "power": "4.59 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:56.462Z"
+    },
+    {
+      "sn": "SN-290",
+      "power": "3.84 kW",
+      "status": "Offline",
+      "last_updated": "2026-02-04T05:21:57.524Z"
+    },
+    {
+      "sn": "SN-291",
+      "power": "3.43 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:57.524Z"
+    },
+    {
+      "sn": "SN-292",
+      "power": "0.64 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:57.524Z"
+    },
+    {
+      "sn": "SN-293",
+      "power": "2.50 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:57.524Z"
+    },
+    {
+      "sn": "SN-294",
+      "power": "3.48 kW",
+      "status": "Offline",
+      "last_updated": "2026-02-04T05:21:57.524Z"
+    },
+    {
+      "sn": "SN-295",
+      "power": "0.04 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:57.524Z"
+    },
+    {
+      "sn": "SN-296",
+      "power": "2.10 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:57.524Z"
+    },
+    {
+      "sn": "SN-297",
+      "power": "1.41 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:57.524Z"
+    },
+    {
+      "sn": "SN-298",
+      "power": "3.39 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:57.524Z"
+    },
+    {
+      "sn": "SN-299",
+      "power": "1.53 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:57.524Z"
+    },
+    {
+      "sn": "SN-300",
+      "power": "3.22 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:58.591Z"
+    },
+    {
+      "sn": "SN-301",
+      "power": "1.85 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:58.591Z"
+    },
+    {
+      "sn": "SN-302",
+      "power": "4.03 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:58.591Z"
+    },
+    {
+      "sn": "SN-303",
+      "power": "1.93 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:58.591Z"
+    },
+    {
+      "sn": "SN-304",
+      "power": "4.47 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:58.591Z"
+    },
+    {
+      "sn": "SN-305",
+      "power": "4.72 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:58.591Z"
+    },
+    {
+      "sn": "SN-306",
+      "power": "1.32 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:58.591Z"
+    },
+    {
+      "sn": "SN-307",
+      "power": "1.53 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:58.591Z"
+    },
+    {
+      "sn": "SN-308",
+      "power": "1.16 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:58.591Z"
+    },
+    {
+      "sn": "SN-309",
+      "power": "0.53 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:58.591Z"
+    },
+    {
+      "sn": "SN-310",
+      "power": "2.05 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:59.644Z"
+    },
+    {
+      "sn": "SN-311",
+      "power": "0.61 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:59.644Z"
+    },
+    {
+      "sn": "SN-312",
+      "power": "3.11 kW",
+      "status": "Offline",
+      "last_updated": "2026-02-04T05:21:59.644Z"
+    },
+    {
+      "sn": "SN-313",
+      "power": "0.66 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:59.644Z"
+    },
+    {
+      "sn": "SN-314",
+      "power": "0.35 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:59.644Z"
+    },
+    {
+      "sn": "SN-315",
+      "power": "2.02 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:59.644Z"
+    },
+    {
+      "sn": "SN-316",
+      "power": "0.16 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:59.644Z"
+    },
+    {
+      "sn": "SN-317",
+      "power": "2.22 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:59.644Z"
+    },
+    {
+      "sn": "SN-318",
+      "power": "3.80 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:59.644Z"
+    },
+    {
+      "sn": "SN-319",
+      "power": "3.36 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:21:59.644Z"
+    },
+    {
+      "sn": "SN-320",
+      "power": "2.54 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:00.707Z"
+    },
+    {
+      "sn": "SN-321",
+      "power": "3.96 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:00.707Z"
+    },
+    {
+      "sn": "SN-322",
+      "power": "3.50 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:00.707Z"
+    },
+    {
+      "sn": "SN-323",
+      "power": "2.56 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:00.707Z"
+    },
+    {
+      "sn": "SN-324",
+      "power": "2.75 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:00.707Z"
+    },
+    {
+      "sn": "SN-325",
+      "power": "2.06 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:00.707Z"
+    },
+    {
+      "sn": "SN-326",
+      "power": "4.34 kW",
+      "status": "Offline",
+      "last_updated": "2026-02-04T05:22:00.707Z"
+    },
+    {
+      "sn": "SN-327",
+      "power": "1.35 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:00.707Z"
+    },
+    {
+      "sn": "SN-328",
+      "power": "4.64 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:00.707Z"
+    },
+    {
+      "sn": "SN-329",
+      "power": "0.29 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:00.707Z"
+    },
+    {
+      "sn": "SN-330",
+      "power": "0.51 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:01.775Z"
+    },
+    {
+      "sn": "SN-331",
+      "power": "0.69 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:01.775Z"
+    },
+    {
+      "sn": "SN-332",
+      "power": "0.71 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:01.775Z"
+    },
+    {
+      "sn": "SN-333",
+      "power": "3.03 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:01.775Z"
+    },
+    {
+      "sn": "SN-334",
+      "power": "3.33 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:01.775Z"
+    },
+    {
+      "sn": "SN-335",
+      "power": "2.37 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:01.775Z"
+    },
+    {
+      "sn": "SN-336",
+      "power": "2.37 kW",
+      "status": "Offline",
+      "last_updated": "2026-02-04T05:22:01.775Z"
+    },
+    {
+      "sn": "SN-337",
+      "power": "4.31 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:01.775Z"
+    },
+    {
+      "sn": "SN-338",
+      "power": "3.97 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:01.775Z"
+    },
+    {
+      "sn": "SN-339",
+      "power": "0.70 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:01.775Z"
+    },
+    {
+      "sn": "SN-340",
+      "power": "1.11 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:02.839Z"
+    },
+    {
+      "sn": "SN-341",
+      "power": "3.40 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:02.839Z"
+    },
+    {
+      "sn": "SN-342",
+      "power": "0.57 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:02.839Z"
+    },
+    {
+      "sn": "SN-343",
+      "power": "4.45 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:02.839Z"
+    },
+    {
+      "sn": "SN-344",
+      "power": "2.69 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:02.839Z"
+    },
+    {
+      "sn": "SN-345",
+      "power": "0.11 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:02.839Z"
+    },
+    {
+      "sn": "SN-346",
+      "power": "4.70 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:02.839Z"
+    },
+    {
+      "sn": "SN-347",
+      "power": "2.87 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:02.839Z"
+    },
+    {
+      "sn": "SN-348",
+      "power": "2.69 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:02.839Z"
+    },
+    {
+      "sn": "SN-349",
+      "power": "4.53 kW",
+      "status": "Offline",
+      "last_updated": "2026-02-04T05:22:02.839Z"
+    },
+    {
+      "sn": "SN-350",
+      "power": "3.41 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:03.899Z"
+    },
+    {
+      "sn": "SN-351",
+      "power": "3.86 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:03.899Z"
+    },
+    {
+      "sn": "SN-352",
+      "power": "3.39 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:03.899Z"
+    },
+    {
+      "sn": "SN-353",
+      "power": "4.23 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:03.899Z"
+    },
+    {
+      "sn": "SN-354",
+      "power": "2.34 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:03.899Z"
+    },
+    {
+      "sn": "SN-355",
+      "power": "2.88 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:03.899Z"
+    },
+    {
+      "sn": "SN-356",
+      "power": "1.62 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:03.899Z"
+    },
+    {
+      "sn": "SN-357",
+      "power": "1.32 kW",
+      "status": "Offline",
+      "last_updated": "2026-02-04T05:22:03.899Z"
+    },
+    {
+      "sn": "SN-358",
+      "power": "4.93 kW",
+      "status": "Offline",
+      "last_updated": "2026-02-04T05:22:03.899Z"
+    },
+    {
+      "sn": "SN-359",
+      "power": "3.00 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:03.899Z"
+    },
+    {
+      "sn": "SN-360",
+      "power": "0.99 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:04.964Z"
+    },
+    {
+      "sn": "SN-361",
+      "power": "4.62 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:04.964Z"
+    },
+    {
+      "sn": "SN-362",
+      "power": "3.62 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:04.964Z"
+    },
+    {
+      "sn": "SN-363",
+      "power": "2.19 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:04.964Z"
+    },
+    {
+      "sn": "SN-364",
+      "power": "4.44 kW",
+      "status": "Offline",
+      "last_updated": "2026-02-04T05:22:04.964Z"
+    },
+    {
+      "sn": "SN-365",
+      "power": "0.17 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:04.964Z"
+    },
+    {
+      "sn": "SN-366",
+      "power": "0.90 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:04.964Z"
+    },
+    {
+      "sn": "SN-367",
+      "power": "4.22 kW",
+      "status": "Offline",
+      "last_updated": "2026-02-04T05:22:04.964Z"
+    },
+    {
+      "sn": "SN-368",
+      "power": "2.67 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:04.964Z"
+    },
+    {
+      "sn": "SN-369",
+      "power": "4.71 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:04.964Z"
+    },
+    {
+      "sn": "SN-370",
+      "power": "1.51 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:06.021Z"
+    },
+    {
+      "sn": "SN-371",
+      "power": "2.50 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:06.021Z"
+    },
+    {
+      "sn": "SN-372",
+      "power": "0.18 kW",
+      "status": "Offline",
+      "last_updated": "2026-02-04T05:22:06.021Z"
+    },
+    {
+      "sn": "SN-373",
+      "power": "2.04 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:06.021Z"
+    },
+    {
+      "sn": "SN-374",
+      "power": "3.88 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:06.021Z"
+    },
+    {
+      "sn": "SN-375",
+      "power": "1.13 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:06.021Z"
+    },
+    {
+      "sn": "SN-376",
+      "power": "0.18 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:06.021Z"
+    },
+    {
+      "sn": "SN-377",
+      "power": "3.04 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:06.021Z"
+    },
+    {
+      "sn": "SN-378",
+      "power": "3.81 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:06.021Z"
+    },
+    {
+      "sn": "SN-379",
+      "power": "0.17 kW",
+      "status": "Offline",
+      "last_updated": "2026-02-04T05:22:06.021Z"
+    },
+    {
+      "sn": "SN-380",
+      "power": "2.32 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:07.085Z"
+    },
+    {
+      "sn": "SN-381",
+      "power": "1.17 kW",
+      "status": "Offline",
+      "last_updated": "2026-02-04T05:22:07.085Z"
+    },
+    {
+      "sn": "SN-382",
+      "power": "2.20 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:07.085Z"
+    },
+    {
+      "sn": "SN-383",
+      "power": "4.85 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:07.085Z"
+    },
+    {
+      "sn": "SN-384",
+      "power": "2.34 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:07.085Z"
+    },
+    {
+      "sn": "SN-385",
+      "power": "0.12 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:07.085Z"
+    },
+    {
+      "sn": "SN-386",
+      "power": "2.23 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:07.085Z"
+    },
+    {
+      "sn": "SN-387",
+      "power": "0.14 kW",
+      "status": "Offline",
+      "last_updated": "2026-02-04T05:22:07.085Z"
+    },
+    {
+      "sn": "SN-388",
+      "power": "0.87 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:07.085Z"
+    },
+    {
+      "sn": "SN-389",
+      "power": "2.59 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:07.085Z"
+    },
+    {
+      "sn": "SN-390",
+      "power": "2.03 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:08.146Z"
+    },
+    {
+      "sn": "SN-391",
+      "power": "4.17 kW",
+      "status": "Offline",
+      "last_updated": "2026-02-04T05:22:08.146Z"
+    },
+    {
+      "sn": "SN-392",
+      "power": "0.31 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:08.146Z"
+    },
+    {
+      "sn": "SN-393",
+      "power": "4.44 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:08.146Z"
+    },
+    {
+      "sn": "SN-394",
+      "power": "3.11 kW",
+      "status": "Offline",
+      "last_updated": "2026-02-04T05:22:08.146Z"
+    },
+    {
+      "sn": "SN-395",
+      "power": "0.86 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:08.146Z"
+    },
+    {
+      "sn": "SN-396",
+      "power": "1.89 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:08.146Z"
+    },
+    {
+      "sn": "SN-397",
+      "power": "0.66 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:08.146Z"
+    },
+    {
+      "sn": "SN-398",
+      "power": "3.33 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:08.146Z"
+    },
+    {
+      "sn": "SN-399",
+      "power": "0.30 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:08.146Z"
+    },
+    {
+      "sn": "SN-400",
+      "power": "2.23 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:09.207Z"
+    },
+    {
+      "sn": "SN-401",
+      "power": "2.69 kW",
+      "status": "Offline",
+      "last_updated": "2026-02-04T05:22:09.207Z"
+    },
+    {
+      "sn": "SN-402",
+      "power": "3.62 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:09.207Z"
+    },
+    {
+      "sn": "SN-403",
+      "power": "2.16 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:09.207Z"
+    },
+    {
+      "sn": "SN-404",
+      "power": "4.65 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:09.207Z"
+    },
+    {
+      "sn": "SN-405",
+      "power": "4.67 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:09.207Z"
+    },
+    {
+      "sn": "SN-406",
+      "power": "2.68 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:09.207Z"
+    },
+    {
+      "sn": "SN-407",
+      "power": "1.97 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:09.207Z"
+    },
+    {
+      "sn": "SN-408",
+      "power": "3.78 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:09.207Z"
+    },
+    {
+      "sn": "SN-409",
+      "power": "2.89 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:09.207Z"
+    },
+    {
+      "sn": "SN-410",
+      "power": "0.80 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:10.269Z"
+    },
+    {
+      "sn": "SN-411",
+      "power": "4.57 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:10.269Z"
+    },
+    {
+      "sn": "SN-412",
+      "power": "4.56 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:10.269Z"
+    },
+    {
+      "sn": "SN-413",
+      "power": "3.46 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:10.269Z"
+    },
+    {
+      "sn": "SN-414",
+      "power": "2.18 kW",
+      "status": "Offline",
+      "last_updated": "2026-02-04T05:22:10.269Z"
+    },
+    {
+      "sn": "SN-415",
+      "power": "2.72 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:10.269Z"
+    },
+    {
+      "sn": "SN-416",
+      "power": "3.37 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:10.269Z"
+    },
+    {
+      "sn": "SN-417",
+      "power": "3.20 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:10.269Z"
+    },
+    {
+      "sn": "SN-418",
+      "power": "4.05 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:10.269Z"
+    },
+    {
+      "sn": "SN-419",
+      "power": "1.88 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:10.269Z"
+    },
+    {
+      "sn": "SN-420",
+      "power": "1.32 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:11.333Z"
+    },
+    {
+      "sn": "SN-421",
+      "power": "1.72 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:11.333Z"
+    },
+    {
+      "sn": "SN-422",
+      "power": "3.65 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:11.333Z"
+    },
+    {
+      "sn": "SN-423",
+      "power": "3.77 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:11.333Z"
+    },
+    {
+      "sn": "SN-424",
+      "power": "2.61 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:11.333Z"
+    },
+    {
+      "sn": "SN-425",
+      "power": "0.22 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:11.333Z"
+    },
+    {
+      "sn": "SN-426",
+      "power": "4.72 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:11.333Z"
+    },
+    {
+      "sn": "SN-427",
+      "power": "1.35 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:11.333Z"
+    },
+    {
+      "sn": "SN-428",
+      "power": "1.25 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:11.333Z"
+    },
+    {
+      "sn": "SN-429",
+      "power": "3.34 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:11.333Z"
+    },
+    {
+      "sn": "SN-430",
+      "power": "2.89 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:12.395Z"
+    },
+    {
+      "sn": "SN-431",
+      "power": "3.54 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:12.395Z"
+    },
+    {
+      "sn": "SN-432",
+      "power": "2.33 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:12.395Z"
+    },
+    {
+      "sn": "SN-433",
+      "power": "4.62 kW",
+      "status": "Offline",
+      "last_updated": "2026-02-04T05:22:12.395Z"
+    },
+    {
+      "sn": "SN-434",
+      "power": "1.12 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:12.395Z"
+    },
+    {
+      "sn": "SN-435",
+      "power": "0.09 kW",
+      "status": "Offline",
+      "last_updated": "2026-02-04T05:22:12.395Z"
+    },
+    {
+      "sn": "SN-436",
+      "power": "1.16 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:12.395Z"
+    },
+    {
+      "sn": "SN-437",
+      "power": "0.88 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:12.395Z"
+    },
+    {
+      "sn": "SN-438",
+      "power": "0.96 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:12.395Z"
+    },
+    {
+      "sn": "SN-439",
+      "power": "0.67 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:12.395Z"
+    },
+    {
+      "sn": "SN-440",
+      "power": "1.82 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:13.461Z"
+    },
+    {
+      "sn": "SN-441",
+      "power": "3.33 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:13.461Z"
+    },
+    {
+      "sn": "SN-442",
+      "power": "3.87 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:13.461Z"
+    },
+    {
+      "sn": "SN-443",
+      "power": "0.97 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:13.461Z"
+    },
+    {
+      "sn": "SN-444",
+      "power": "1.48 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:13.461Z"
+    },
+    {
+      "sn": "SN-445",
+      "power": "3.41 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:13.461Z"
+    },
+    {
+      "sn": "SN-446",
+      "power": "2.03 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:13.461Z"
+    },
+    {
+      "sn": "SN-447",
+      "power": "0.05 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:13.461Z"
+    },
+    {
+      "sn": "SN-448",
+      "power": "4.23 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:13.461Z"
+    },
+    {
+      "sn": "SN-449",
+      "power": "1.08 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:13.461Z"
+    },
+    {
+      "sn": "SN-450",
+      "power": "1.47 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:14.516Z"
+    },
+    {
+      "sn": "SN-451",
+      "power": "1.83 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:14.516Z"
+    },
+    {
+      "sn": "SN-452",
+      "power": "3.31 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:14.516Z"
+    },
+    {
+      "sn": "SN-453",
+      "power": "4.37 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:14.516Z"
+    },
+    {
+      "sn": "SN-454",
+      "power": "4.27 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:14.516Z"
+    },
+    {
+      "sn": "SN-455",
+      "power": "1.42 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:14.516Z"
+    },
+    {
+      "sn": "SN-456",
+      "power": "4.89 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:14.516Z"
+    },
+    {
+      "sn": "SN-457",
+      "power": "0.46 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:14.516Z"
+    },
+    {
+      "sn": "SN-458",
+      "power": "4.96 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:14.516Z"
+    },
+    {
+      "sn": "SN-459",
+      "power": "0.21 kW",
+      "status": "Offline",
+      "last_updated": "2026-02-04T05:22:14.516Z"
+    },
+    {
+      "sn": "SN-460",
+      "power": "4.11 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:15.580Z"
+    },
+    {
+      "sn": "SN-461",
+      "power": "2.08 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:15.580Z"
+    },
+    {
+      "sn": "SN-462",
+      "power": "4.17 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:15.580Z"
+    },
+    {
+      "sn": "SN-463",
+      "power": "4.04 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:15.580Z"
+    },
+    {
+      "sn": "SN-464",
+      "power": "0.64 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:15.580Z"
+    },
+    {
+      "sn": "SN-465",
+      "power": "0.56 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:15.580Z"
+    },
+    {
+      "sn": "SN-466",
+      "power": "0.69 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:15.580Z"
+    },
+    {
+      "sn": "SN-467",
+      "power": "2.02 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:15.580Z"
+    },
+    {
+      "sn": "SN-468",
+      "power": "4.68 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:15.580Z"
+    },
+    {
+      "sn": "SN-469",
+      "power": "3.30 kW",
+      "status": "Offline",
+      "last_updated": "2026-02-04T05:22:15.580Z"
+    },
+    {
+      "sn": "SN-470",
+      "power": "2.20 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:16.646Z"
+    },
+    {
+      "sn": "SN-471",
+      "power": "3.88 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:16.646Z"
+    },
+    {
+      "sn": "SN-472",
+      "power": "0.25 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:16.646Z"
+    },
+    {
+      "sn": "SN-473",
+      "power": "2.47 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:16.646Z"
+    },
+    {
+      "sn": "SN-474",
+      "power": "2.92 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:16.646Z"
+    },
+    {
+      "sn": "SN-475",
+      "power": "3.98 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:16.646Z"
+    },
+    {
+      "sn": "SN-476",
+      "power": "2.90 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:16.646Z"
+    },
+    {
+      "sn": "SN-477",
+      "power": "0.28 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:16.646Z"
+    },
+    {
+      "sn": "SN-478",
+      "power": "1.11 kW",
+      "status": "Offline",
+      "last_updated": "2026-02-04T05:22:16.646Z"
+    },
+    {
+      "sn": "SN-479",
+      "power": "1.73 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:16.646Z"
+    },
+    {
+      "sn": "SN-480",
+      "power": "0.14 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:17.704Z"
+    },
+    {
+      "sn": "SN-481",
+      "power": "4.52 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:17.704Z"
+    },
+    {
+      "sn": "SN-482",
+      "power": "1.76 kW",
+      "status": "Offline",
+      "last_updated": "2026-02-04T05:22:17.704Z"
+    },
+    {
+      "sn": "SN-483",
+      "power": "4.33 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:17.704Z"
+    },
+    {
+      "sn": "SN-484",
+      "power": "0.34 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:17.704Z"
+    },
+    {
+      "sn": "SN-485",
+      "power": "0.35 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:17.704Z"
+    },
+    {
+      "sn": "SN-486",
+      "power": "2.11 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:17.704Z"
+    },
+    {
+      "sn": "SN-487",
+      "power": "4.96 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:17.704Z"
+    },
+    {
+      "sn": "SN-488",
+      "power": "4.27 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:17.704Z"
+    },
+    {
+      "sn": "SN-489",
+      "power": "3.09 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:17.704Z"
+    },
+    {
+      "sn": "SN-490",
+      "power": "3.29 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:18.770Z"
+    },
+    {
+      "sn": "SN-491",
+      "power": "0.43 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:18.770Z"
+    },
+    {
+      "sn": "SN-492",
+      "power": "4.13 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:18.770Z"
+    },
+    {
+      "sn": "SN-493",
+      "power": "3.28 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:18.770Z"
+    },
+    {
+      "sn": "SN-494",
+      "power": "4.01 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:18.770Z"
+    },
+    {
+      "sn": "SN-495",
+      "power": "0.41 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:18.770Z"
+    },
+    {
+      "sn": "SN-496",
+      "power": "4.25 kW",
+      "status": "Offline",
+      "last_updated": "2026-02-04T05:22:18.770Z"
+    },
+    {
+      "sn": "SN-497",
+      "power": "0.41 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:18.770Z"
+    },
+    {
+      "sn": "SN-498",
+      "power": "3.95 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:18.770Z"
+    },
+    {
+      "sn": "SN-499",
+      "power": "0.38 kW",
+      "status": "Online",
+      "last_updated": "2026-02-04T05:22:18.770Z"
+    }
+  ]
+}
